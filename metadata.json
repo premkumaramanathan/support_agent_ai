@@ -1,0 +1,6 @@
+{
+  "name": "SupportAI",
+  "description": "A Support AI Customer Support Agent with automated intent detection, order tracking, refund processing, and human escalation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
